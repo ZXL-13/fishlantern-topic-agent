@@ -1,0 +1,602 @@
+[
+ {
+  "idx": 1,
+  "platform": "douyin",
+  "comment_id": 467,
+  "content_hash": "557b16c7541bdcfc",
+  "content": "美美嘟[抱抱你][抱抱你][抱抱你]",
+  "gold_theme": "craft",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 2,
+  "platform": "douyin",
+  "comment_id": 693,
+  "content_hash": "4cc203bf8197ae74",
+  "content": "谢谢[爱心]",
+  "gold_theme": "other",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 3,
+  "platform": "douyin",
+  "comment_id": 608,
+  "content_hash": "140c44df1a6fa921",
+  "content": "速来",
+  "gold_theme": "travel",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 4,
+  "platform": "douyin",
+  "comment_id": 1132,
+  "content_hash": "cabf0a8ff865b8a8",
+  "content": "老师们，晚上好，你们把中国的文化传承下去[赞][赞][赞][鼓掌][鼓掌][鼓掌]",
+  "gold_theme": "culture",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 5,
+  "platform": "douyin",
+  "comment_id": 1048,
+  "content_hash": "31112397c51d0e42",
+  "content": "我儿子被逗笑了，问我怎么那么多嘎嘎🦆",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 6,
+  "platform": "douyin",
+  "comment_id": 563,
+  "content_hash": "665be76c25904817",
+  "content": "",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 7,
+  "platform": "douyin",
+  "comment_id": 694,
+  "content_hash": "35db7af22c6b185a",
+  "content": "带娃去玩啦",
+  "gold_theme": "travel",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 8,
+  "platform": "douyin",
+  "comment_id": 1267,
+  "content_hash": "4e350c92e4940feb",
+  "content": "请问外地人要怎么去这个地方呢？？有住宿吗？[猪头][猪头]",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 9,
+  "platform": "douyin",
+  "comment_id": 381,
+  "content_hash": "665be76c25904817",
+  "content": "",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 10,
+  "platform": "douyin",
+  "comment_id": 749,
+  "content_hash": "5ecdecbe00e6e8ea",
+  "content": "[赞][赞][比心][比心]",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 11,
+  "platform": "douyin",
+  "comment_id": 952,
+  "content_hash": "f4a75ae4aa026b76",
+  "content": "江苏人都知道徽州鱼灯了吗[捂脸]传的够远的",
+  "gold_theme": "culture",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 12,
+  "platform": "douyin",
+  "comment_id": 1125,
+  "content_hash": "ff801ffa449138af",
+  "content": "[抱拳][抱拳][抱拳]",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 13,
+  "platform": "douyin",
+  "comment_id": 339,
+  "content_hash": "91332c69c22c4d89",
+  "content": "好多粉丝",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 14,
+  "platform": "douyin",
+  "comment_id": 1703,
+  "content_hash": "de7107f3c8195594",
+  "content": "[赞][赞][赞][赞][赞]",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 15,
+  "platform": "douyin",
+  "comment_id": 1576,
+  "content_hash": "2ee2d84eaa50f189",
+  "content": "[赞][赞][赞][鼓掌][鼓掌][鼓掌]",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 16,
+  "platform": "douyin",
+  "comment_id": 599,
+  "content_hash": "7fb2ce77081d68a6",
+  "content": "接 顺风顺水",
+  "gold_theme": "emotion",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 17,
+  "platform": "douyin",
+  "comment_id": 314,
+  "content_hash": "bae47dbb86c0c1ee",
+  "content": "是的，人很多！",
+  "gold_theme": "travel",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 18,
+  "platform": "douyin",
+  "comment_id": 822,
+  "content_hash": "1b86afb9b8a70bed",
+  "content": "这个是哪里啊？[赞][赞][赞]",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 19,
+  "platform": "douyin",
+  "comment_id": 1288,
+  "content_hash": "4892bc10c35d2ed1",
+  "content": "你是本地的吗",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 20,
+  "platform": "douyin",
+  "comment_id": 1097,
+  "content_hash": "192b4383e81bc888",
+  "content": "[赞][赞][赞]",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 21,
+  "platform": "douyin",
+  "comment_id": 823,
+  "content_hash": "e7b76e3c4777d1d3",
+  "content": "歙县",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 22,
+  "platform": "douyin",
+  "comment_id": 1342,
+  "content_hash": "df4c43b11ed912f0",
+  "content": "初一晚上的瞻淇[比心]",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 23,
+  "platform": "douyin",
+  "comment_id": 1130,
+  "content_hash": "fe848396a7d03886",
+  "content": "当走进深山砍竹子的一刻开始，我就感觉到跟瞻淇鱼灯产生了很深的联系，为了完整学会做鱼灯，我一根一根的劈竹条，直到手上扎满了倒刺，熬到三更半夜，就为了扎出一个满意的框架。\n\n  了解沾旗村守正创新的故事后，在汪老师的鼓励下，我尝试设计了自己鱼灯图案，一只独属于神鸟的“火鱼”，村里人对我的设计连连称赞，说我有做鱼灯设计的潜力。\n\n跟村里老人们取经学会了舞鱼灯，也很荣幸担任了一次鱼灯队的领队，看着村民们被我的热情感染，纷纷拿出自家的鱼灯加入游灯队伍，我终于感觉到传播中国文化是多么骄傲和有意义，有更多人加入我们的队伍，这就是传播文化的意义。\n\n“瞻彼淇奥，绿竹猗猗”，这条从诗经里游出来的鱼，承载着徽州人世代的情感和祝福。\n“凤箫声动，玉壶光转，一夜鱼龙舞”，这条游了千年的鱼，在这个日新月异的时代，演绎着生动的徽州历史。\n穿越千年点亮这盏鱼灯，祝每一个乘风破浪的梦，都能心如所愿。",
+  "gold_theme": "craft",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 24,
+  "platform": "douyin",
+  "comment_id": 276,
+  "content_hash": "97b910d96d886ed4",
+  "content": "遇到了 好美！",
+  "gold_theme": "craft",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 25,
+  "platform": "douyin",
+  "comment_id": 93,
+  "content_hash": "629da06b086065c9",
+  "content": "@用户 下次去看鱼灯吧",
+  "gold_theme": "travel",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 26,
+  "platform": "douyin",
+  "comment_id": 391,
+  "content_hash": "8f9c59048f0e006c",
+  "content": "[666]",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 27,
+  "platform": "douyin",
+  "comment_id": 1101,
+  "content_hash": "192b4383e81bc888",
+  "content": "[赞][赞][赞]",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 28,
+  "platform": "douyin",
+  "comment_id": 533,
+  "content_hash": "8f9c59048f0e006c",
+  "content": "[666]",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 29,
+  "platform": "douyin",
+  "comment_id": 774,
+  "content_hash": "55ccf6a6ec15fc91",
+  "content": "是的。估计接下来其他城市也要有了[捂脸]",
+  "gold_theme": "culture",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 30,
+  "platform": "douyin",
+  "comment_id": 274,
+  "content_hash": "9a5e8720963cda18",
+  "content": "龙灯才是王道，鱼灯是旁门左道[裂开]",
+  "gold_theme": "concern",
+  "gold_sentiment": "negative",
+  "ambiguous": false
+ },
+ {
+  "idx": 31,
+  "platform": "xhs",
+  "comment_id": 1035,
+  "content_hash": "013119bab7986c4a",
+  "content": "不能啦",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": true
+ },
+ {
+  "idx": 32,
+  "platform": "xhs",
+  "comment_id": 3001,
+  "content_hash": "b50facade024b724",
+  "content": "压根就没拦路，我们接驳车去的，接驳车也没人说村里人超负荷了，到了那两公里堵了一个半小时，村子都没进得去",
+  "gold_theme": "concern",
+  "gold_sentiment": "negative",
+  "ambiguous": false
+ },
+ {
+  "idx": 33,
+  "platform": "xhs",
+  "comment_id": 1738,
+  "content_hash": "cd2c402ceed4f7e9",
+  "content": "并不推荐本周去卖花渔村[汗颜R]虽然和瞻淇近，但是开的花不多[汗颜R]",
+  "gold_theme": "concern",
+  "gold_sentiment": "negative",
+  "ambiguous": false
+ },
+ {
+  "idx": 34,
+  "platform": "xhs",
+  "comment_id": 2365,
+  "content_hash": "fbf84ecc9c9fadb1",
+  "content": "@用户",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 35,
+  "platform": "xhs",
+  "comment_id": 237,
+  "content_hash": "f184ff3c024ffca2",
+  "content": "不是过了明年",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": true
+ },
+ {
+  "idx": 36,
+  "platform": "xhs",
+  "comment_id": 1679,
+  "content_hash": "61c2fc75c763ce61",
+  "content": "去徽州古城看鱼灯的话是不是没必要再去瞻淇村看了？",
+  "gold_theme": "travel",
+  "gold_sentiment": "neutral",
+  "ambiguous": true
+ },
+ {
+  "idx": 37,
+  "platform": "xhs",
+  "comment_id": 1015,
+  "content_hash": "b8652475fbdb0d15",
+  "content": "汪满田的氛围最好，过年的感觉超浓，去年去挤了一下，推荐坐接驳车去到了走一小截路大概不到一公里吧。约车去路太窄容易堵车，坐接驳车都要快1个小时。鱼灯和烟花好像同时进行有点忘记了 2个多小时，没有去过或者只来徽州一次还是很推荐。超级值，结束就要往回走去等接驳车 我去年没经验 等了好久。里面住宿不推荐2.3百和外面4.50的条件差不多[笑哭R]",
+  "gold_theme": "travel",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 38,
+  "platform": "xhs",
+  "comment_id": 454,
+  "content_hash": "4384d3a67dc4bb43",
+  "content": "呈坎门票101元。",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 39,
+  "platform": "xhs",
+  "comment_id": 907,
+  "content_hash": "1b13b9bd005f9cb9",
+  "content": "后面不确定，今年应该还会有",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 40,
+  "platform": "xhs",
+  "comment_id": 12,
+  "content_hash": "c35641231ff9fb5b",
+  "content": "需要，找老板娘约就好",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 41,
+  "platform": "xhs",
+  "comment_id": 3173,
+  "content_hash": "349d5da6e57704d3",
+  "content": "你得亏没去，堵到无法走，简直了",
+  "gold_theme": "concern",
+  "gold_sentiment": "negative",
+  "ambiguous": false
+ },
+ {
+  "idx": 42,
+  "platform": "xhs",
+  "comment_id": 3057,
+  "content_hash": "1068524ffa656612",
+  "content": "拍的好好看",
+  "gold_theme": "craft",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 43,
+  "platform": "xhs",
+  "comment_id": 1773,
+  "content_hash": "8a88d9644bff6493",
+  "content": "[派对R]冲，私",
+  "gold_theme": "commerce",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 44,
+  "platform": "xhs",
+  "comment_id": 3191,
+  "content_hash": "afbfe1eb8d57abbf",
+  "content": "古城天天都有表演，他们就要去瞻淇有什么办法，反正我看见帖子，有一个算一个，都劝别去，本来就只是四五线城市，能有多大的统筹发展力，不能拿那些发展成熟的景区来比较",
+  "gold_theme": "concern",
+  "gold_sentiment": "negative",
+  "ambiguous": false
+ },
+ {
+  "idx": 45,
+  "platform": "xhs",
+  "comment_id": 1181,
+  "content_hash": "2ccda36d1820d595",
+  "content": "有没有晚上亮灯的鱼灯照片呀 我看看现场啥样的[偷笑R]",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 46,
+  "platform": "xhs",
+  "comment_id": 1168,
+  "content_hash": "efa8a635c9aa3cc5",
+  "content": "求微信！",
+  "gold_theme": "commerce",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 47,
+  "platform": "xhs",
+  "comment_id": 2132,
+  "content_hash": "63f770b3b69f7c3e",
+  "content": "已经在加强治安了 今天人流量太多 过几天会控制 人少了会好多 毕竟也不会有那么多人慕名而来",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 48,
+  "platform": "xhs",
+  "comment_id": 2333,
+  "content_hash": "23192efb73adfb77",
+  "content": "十一我来，有活动饱了眼福",
+  "gold_theme": "travel",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 49,
+  "platform": "xhs",
+  "comment_id": 761,
+  "content_hash": "c6dabe4df509713f",
+  "content": "感谢，感恩，感动[飞吻R][飞吻R][飞吻R]",
+  "gold_theme": "emotion",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ },
+ {
+  "idx": 50,
+  "platform": "xhs",
+  "comment_id": 848,
+  "content_hash": "f7e6d0a30da62059",
+  "content": "你不知道AI会胡说八道吗？",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 51,
+  "platform": "xhs",
+  "comment_id": 221,
+  "content_hash": "76a9814cd2fdfda0",
+  "content": "为什么不去看汪满田鱼灯呢？",
+  "gold_theme": "travel",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 52,
+  "platform": "xhs",
+  "comment_id": 1459,
+  "content_hash": "8af022808d269f04",
+  "content": "live图的是手机，其他是相机哦",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": true
+ },
+ {
+  "idx": 53,
+  "platform": "xhs",
+  "comment_id": 385,
+  "content_hash": "2f9e9c994806f9c8",
+  "content": "你好，请问年前有没有啊",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 54,
+  "platform": "xhs",
+  "comment_id": 940,
+  "content_hash": "4bd4d42f545f68f1",
+  "content": "哈哈理解 只能说过年期间大家对旅游资源的需求越来越大 已经远超瞻淇村的承载力了",
+  "gold_theme": "concern",
+  "gold_sentiment": "negative",
+  "ambiguous": false
+ },
+ {
+  "idx": 55,
+  "platform": "xhs",
+  "comment_id": 2990,
+  "content_hash": "e15458cb4d8e8cf9",
+  "content": "不是很有趣，就是转了半天也不算表演吧，我觉得不值得大老远跑过去，呈坎本身还是很美的",
+  "gold_theme": "concern",
+  "gold_sentiment": "negative",
+  "ambiguous": false
+ },
+ {
+  "idx": 56,
+  "platform": "xhs",
+  "comment_id": 81,
+  "content_hash": "e915cc3d8bc20d37",
+  "content": "6点半",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 57,
+  "platform": "xhs",
+  "comment_id": 746,
+  "content_hash": "f3597a7454f75f76",
+  "content": "@用户🥕",
+  "gold_theme": "other",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 58,
+  "platform": "xhs",
+  "comment_id": 2685,
+  "content_hash": "3d8ad180b1fa26c5",
+  "content": "有的，免费",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 59,
+  "platform": "xhs",
+  "comment_id": 636,
+  "content_hash": "68b0bd1f70a3da2c",
+  "content": "请问是不是这个月十号也有表演",
+  "gold_theme": "info",
+  "gold_sentiment": "neutral",
+  "ambiguous": false
+ },
+ {
+  "idx": 60,
+  "platform": "xhs",
+  "comment_id": 236,
+  "content_hash": "a6c20d0fefd8ee7b",
+  "content": "哇哦[飞吻R][飞吻R]",
+  "gold_theme": "other",
+  "gold_sentiment": "positive",
+  "ambiguous": false
+ }
+]
