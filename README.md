@@ -169,3 +169,9 @@ fishlantern-topic-agent/
 
 - 本 Demo 不沿用论文的数字，也不宣称复现论文的 LDA 结果；
 - 论文的 LDA 是 3 个无监督词簇，原先由我本人人工定义命名；本 Demo 改用 8 类可解释标签 + 人工金标准评估，解决的是"可运营、可核对"的问题。
+<img width="2544" height="2442" alt="efe706c6-3f27-4fbf-b843-8c4851da428b" src="https://github.com/user-attachments/assets/b74c78c5-bcb8-4ee9-bd4d-db4d5e3403a9" />
+<img width="2544" height="3037" alt="114977ee-414d-4698-9d2e-6825aafaee83" src="https://github.com/user-attachments/assets/8ce36587-7aa8-4c6b-b446-758bad858d9e" />
+<img width="2501" height="1423" alt="image" src="https://github.com/user-attachments/assets/c475df50-4ddf-4e9e-aa38-94c07060da3c" />
+<img width="2544" height="2442" alt="dd04284b-0d67-41eb-9b78-c0d4196b7366" src="https://github.com/user-attachments/assets/4b72143f-0aba-4149-9b8a-f787e94eccab" />
+
+
