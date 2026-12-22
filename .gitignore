@@ -1,0 +1,14 @@
+# 本地环境与密钥
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+start-demo.bat
+
+# 全量数据与全量标注结果不入库（仓库只带脱敏样例库与样例标签）
+data/fishlantern.db
+data/labels.db
+data/pilot.db
+data/labels_mock.db
+*.log
