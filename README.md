@@ -155,7 +155,6 @@ fishlantern-topic-agent/
 │   ├── sample.db        # 脱敏样例评论（每平台 600 条，入库）
 │   ├── labels_sample.db # 样例标签（入库）
 │   └── gold.json        # 60 条人工金标准（入库）
-├── docs/                # 演示脚本 / 面试问答 / 代码导读
 └── tests/               # 21 个单元测试
 ```
 
